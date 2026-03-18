@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(# Copy all files from temp Vite project to travel dir, preserving existing files\ncp -rn /tmp/vite-temp/my-app/* /Users/aren/Projects/temp/travel/ && cp -n /tmp/vite-temp/my-app/.gitignore /Users/aren/Projects/temp/travel/ 2>/dev/null; echo \"Done copying\")",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(timeout 10 npx vite --host)",
+      "Bash(npx vite:*)",
+      "Bash(npm run:*)",
+      "Bash(kill %1)",
+      "WebFetch(domain:open.er-api.com)"
+    ]
+  }
+}
